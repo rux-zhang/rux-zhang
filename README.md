@@ -14,6 +14,8 @@ MTE 100 final project, Fall 2026 to present
 
 Team project to design and build a robot that plays chess using VEX, LEGO, and TETRIX. Combines mechanical design, motors, and programming into one working system.
 
+📂 **Code, photos and full demo: [rux-zhang/chess-robot](https://github.com/rux-zhang/chess-robot)**
+
 [<img src="https://img.youtube.com/vi/zRy7VajzOWg/hqdefault.jpg" width="300" alt="Chess-playing robot video">](https://youtube.com/shorts/zRy7VajzOWg)
 
 ### 2. Waterloo Formula Electric, Aerodynamics sub-team
